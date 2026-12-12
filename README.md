@@ -1,1 +1,1 @@
-This repository demonstrates basic Git version-control operations and publishing a project to Github
+# Git and Github Practical I Practiced
